@@ -1,0 +1,16 @@
+<Window x:Class="FSLearnUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="FSLearn - Filipino Sign Language Learning Platform" 
+        Height="768" Width="1200"
+        MinHeight="680" MinWidth="1000"
+        WindowStartupLocation="CenterScreen"
+        Background="#0A1628"
+        FontFamily="Segoe UI"
+        Closing="Window_Closing">
+    
+    <Grid>
+        <!-- Dynamic UserControl container for swapping Login, Register, and Dashboard views -->
+        <ContentControl x:Name="ViewContainer"/>
+    </Grid>
+</Window>

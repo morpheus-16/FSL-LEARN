@@ -1,0 +1,637 @@
+2026-07-04 07:46:41,616 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 07:46:41,626 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:46:41,628 [DEBUG] interactive is False
+2026-07-04 07:46:41,628 [DEBUG] platform is win32
+2026-07-04 07:46:41,693 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:46:41,697 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 07:46:42,762 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 07:46:42,763 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 07:46:44,464 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 07:48:05,272 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 07:48:05,279 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:48:05,281 [DEBUG] interactive is False
+2026-07-04 07:48:05,281 [DEBUG] platform is win32
+2026-07-04 07:48:05,337 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:48:05,340 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 07:48:06,335 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 07:48:06,335 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 07:48:07,926 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 07:50:49,425 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 07:50:49,432 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:50:49,434 [DEBUG] interactive is False
+2026-07-04 07:50:49,434 [DEBUG] platform is win32
+2026-07-04 07:50:49,530 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:50:49,536 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 07:50:50,589 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 07:50:50,590 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 07:50:52,266 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 07:51:52,644 [INFO] Client connected: ('127.0.0.1', 62578)
+2026-07-04 07:51:52,646 [INFO] Stream loop started.
+2026-07-04 07:51:52,665 [INFO] Command: start  value=''
+2026-07-04 07:51:52,667 [INFO] Opening camera 0...
+2026-07-04 07:51:52,893 [INFO] Stream loop ended.
+2026-07-04 07:51:52,894 [INFO] Client disconnected.
+2026-07-04 07:51:54,148 [INFO] Client connected: ('127.0.0.1', 62579)
+2026-07-04 07:51:54,150 [INFO] Command: start  value=''
+2026-07-04 07:51:54,150 [INFO] Stream loop started.
+2026-07-04 07:51:54,151 [INFO] Opening camera 0...
+2026-07-04 07:51:54,387 [INFO] Stream loop ended.
+2026-07-04 07:51:54,388 [INFO] Client disconnected.
+2026-07-04 07:51:54,802 [INFO] Client connected: ('127.0.0.1', 62580)
+2026-07-04 07:51:54,803 [INFO] Command: start  value=''
+2026-07-04 07:51:54,805 [INFO] Stream loop started.
+2026-07-04 07:51:54,805 [INFO] Opening camera 0...
+2026-07-04 07:51:55,043 [INFO] Stream loop ended.
+2026-07-04 07:51:55,043 [INFO] Client disconnected.
+2026-07-04 07:51:57,879 [INFO] Client connected: ('127.0.0.1', 62581)
+2026-07-04 07:51:57,881 [INFO] Command: start  value=''
+2026-07-04 07:51:57,882 [INFO] Stream loop started.
+2026-07-04 07:51:57,882 [INFO] Opening camera 0...
+2026-07-04 07:51:58,123 [INFO] Stream loop ended.
+2026-07-04 07:51:58,124 [INFO] Client disconnected.
+2026-07-04 07:51:58,448 [INFO] Client connected: ('127.0.0.1', 62582)
+2026-07-04 07:51:58,449 [INFO] Command: start  value=''
+2026-07-04 07:51:58,451 [INFO] Opening camera 0...
+2026-07-04 07:51:58,451 [INFO] Stream loop started.
+2026-07-04 07:51:58,697 [INFO] Stream loop ended.
+2026-07-04 07:51:58,698 [INFO] Client disconnected.
+2026-07-04 07:51:58,862 [INFO] Client connected: ('127.0.0.1', 62583)
+2026-07-04 07:51:58,864 [INFO] Command: start  value=''
+2026-07-04 07:51:58,865 [INFO] Stream loop started.
+2026-07-04 07:51:58,865 [INFO] Opening camera 0...
+2026-07-04 07:51:59,103 [INFO] Stream loop ended.
+2026-07-04 07:51:59,104 [INFO] Client disconnected.
+2026-07-04 07:51:59,104 [INFO] Client connected: ('127.0.0.1', 62584)
+2026-07-04 07:51:59,105 [INFO] Command: start  value=''
+2026-07-04 07:51:59,106 [INFO] Stream loop started.
+2026-07-04 07:51:59,107 [INFO] Opening camera 0...
+2026-07-04 07:51:59,341 [INFO] Stream loop ended.
+2026-07-04 07:51:59,342 [INFO] Client disconnected.
+2026-07-04 07:51:59,551 [INFO] Client connected: ('127.0.0.1', 62585)
+2026-07-04 07:51:59,553 [INFO] Command: start  value=''
+2026-07-04 07:51:59,556 [INFO] Stream loop started.
+2026-07-04 07:51:59,558 [INFO] Opening camera 0...
+2026-07-04 07:51:59,800 [INFO] Stream loop ended.
+2026-07-04 07:51:59,801 [INFO] Client disconnected.
+2026-07-04 07:51:59,823 [INFO] Client connected: ('127.0.0.1', 62586)
+2026-07-04 07:51:59,824 [INFO] Command: start  value=''
+2026-07-04 07:51:59,824 [INFO] Stream loop started.
+2026-07-04 07:51:59,829 [INFO] Opening camera 0...
+2026-07-04 07:52:00,067 [INFO] Stream loop ended.
+2026-07-04 07:52:00,067 [INFO] Client disconnected.
+2026-07-04 07:52:01,176 [INFO] Client connected: ('127.0.0.1', 62587)
+2026-07-04 07:52:01,177 [INFO] Command: start  value=''
+2026-07-04 07:52:01,179 [INFO] Stream loop started.
+2026-07-04 07:52:01,181 [INFO] Opening camera 0...
+2026-07-04 07:52:01,421 [INFO] Stream loop ended.
+2026-07-04 07:52:01,422 [INFO] Client disconnected.
+2026-07-04 07:52:07,054 [INFO] Camera started successfully.
+2026-07-04 07:52:11,547 [INFO] Camera started successfully.
+2026-07-04 07:52:11,561 [INFO] Camera started successfully.
+2026-07-04 07:52:11,562 [INFO] Camera started successfully.
+2026-07-04 07:52:11,564 [INFO] Camera started successfully.
+2026-07-04 07:52:11,564 [INFO] Camera started successfully.
+2026-07-04 07:52:11,565 [INFO] Camera started successfully.
+2026-07-04 07:52:11,566 [INFO] Camera started successfully.
+2026-07-04 07:52:11,566 [INFO] Camera started successfully.
+2026-07-04 07:52:11,566 [INFO] Camera started successfully.
+2026-07-04 07:52:18,619 [INFO] Client connected: ('127.0.0.1', 62590)
+2026-07-04 07:52:18,621 [INFO] Stream loop started.
+2026-07-04 07:52:18,640 [INFO] Command: start  value=''
+2026-07-04 07:52:18,641 [INFO] Opening camera 0...
+2026-07-04 07:52:18,641 [INFO] Camera started successfully.
+2026-07-04 07:52:18,867 [INFO] Stream loop: connection closed ([WinError 10054] An existing connection was forcibly closed by the remote host)
+2026-07-04 07:52:18,867 [INFO] Stream loop ended.
+2026-07-04 07:52:19,175 [INFO] Camera stopped.
+2026-07-04 07:52:19,175 [INFO] Client disconnected.
+2026-07-04 07:52:24,816 [INFO] Client connected: ('127.0.0.1', 62592)
+2026-07-04 07:52:24,818 [INFO] Command: start  value=''
+2026-07-04 07:52:24,820 [INFO] Stream loop started.
+2026-07-04 07:52:24,821 [INFO] Opening camera 0...
+2026-07-04 07:52:25,066 [INFO] Stream loop ended.
+2026-07-04 07:52:25,067 [INFO] Client disconnected.
+2026-07-04 07:52:30,747 [INFO] Camera started successfully.
+2026-07-04 07:52:58,619 [INFO] Client connected: ('127.0.0.1', 59159)
+2026-07-04 07:52:58,622 [INFO] Command: start  value=''
+2026-07-04 07:52:58,623 [INFO] Stream loop started.
+2026-07-04 07:52:58,623 [INFO] Opening camera 0...
+2026-07-04 07:52:58,623 [INFO] Camera started successfully.
+2026-07-04 07:52:58,860 [INFO] Stream loop: connection closed ([WinError 10054] An existing connection was forcibly closed by the remote host)
+2026-07-04 07:52:58,860 [INFO] Stream loop ended.
+2026-07-04 07:52:59,172 [INFO] Camera stopped.
+2026-07-04 07:52:59,173 [INFO] Client disconnected.
+2026-07-04 07:53:58,134 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 07:53:58,140 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:53:58,141 [DEBUG] interactive is False
+2026-07-04 07:53:58,142 [DEBUG] platform is win32
+2026-07-04 07:53:58,202 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:53:58,206 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 07:53:59,199 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 07:53:59,200 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 07:54:00,854 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 07:56:07,065 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 07:56:07,072 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:56:07,074 [DEBUG] interactive is False
+2026-07-04 07:56:07,074 [DEBUG] platform is win32
+2026-07-04 07:56:07,126 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:56:07,130 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 07:56:08,088 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 07:56:08,089 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 07:56:09,752 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 07:56:26,763 [INFO] Client connected: ('127.0.0.1', 54945)
+2026-07-04 07:56:26,764 [INFO] Stream loop started.
+2026-07-04 07:56:26,783 [INFO] Command: start  value=''
+2026-07-04 07:56:26,785 [INFO] Opening camera 0...
+2026-07-04 07:56:32,631 [INFO] Camera started successfully.
+2026-07-04 07:56:54,077 [INFO] Command: stop  value=''
+2026-07-04 07:56:54,382 [INFO] Camera stopped.
+2026-07-04 07:56:54,880 [INFO] Command: start  value=''
+2026-07-04 07:56:54,881 [INFO] Opening camera 0...
+2026-07-04 07:57:00,676 [INFO] Camera started successfully.
+2026-07-04 07:57:13,526 [INFO] Stream loop ended.
+2026-07-04 07:57:13,824 [INFO] Camera stopped.
+2026-07-04 07:57:13,824 [INFO] Client disconnected.
+2026-07-04 07:58:33,482 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 07:58:33,489 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:58:33,491 [DEBUG] interactive is False
+2026-07-04 07:58:33,492 [DEBUG] platform is win32
+2026-07-04 07:58:33,560 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 07:58:33,565 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 07:58:34,596 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 07:58:34,596 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 07:58:36,120 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 07:58:44,274 [INFO] Client connected: ('127.0.0.1', 53484)
+2026-07-04 07:58:44,276 [INFO] Stream loop started.
+2026-07-04 07:58:44,295 [INFO] Command: start  value=''
+2026-07-04 07:58:44,296 [INFO] Opening camera 0...
+2026-07-04 07:58:51,493 [INFO] Camera started successfully.
+2026-07-04 07:59:45,557 [INFO] Command: undo  value=''
+2026-07-04 07:59:46,184 [INFO] Command: undo  value=''
+2026-07-04 07:59:46,390 [INFO] Command: undo  value=''
+2026-07-04 07:59:46,557 [INFO] Command: undo  value=''
+2026-07-04 07:59:46,744 [INFO] Command: undo  value=''
+2026-07-04 07:59:46,912 [INFO] Command: undo  value=''
+2026-07-04 07:59:47,049 [INFO] Command: undo  value=''
+2026-07-04 07:59:47,225 [INFO] Command: undo  value=''
+2026-07-04 07:59:47,367 [INFO] Command: undo  value=''
+2026-07-04 07:59:47,544 [INFO] Command: undo  value=''
+2026-07-04 07:59:48,064 [INFO] Command: clear  value=''
+2026-07-04 07:59:50,272 [INFO] Command: set_mode  value='Words'
+2026-07-04 07:59:58,706 [INFO] Command: set_mode  value='Letters'
+2026-07-04 08:00:11,235 [INFO] Stream loop ended.
+2026-07-04 08:00:11,552 [INFO] Camera stopped.
+2026-07-04 08:00:11,552 [INFO] Client disconnected.
+2026-07-04 08:04:14,860 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 08:04:14,868 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:04:14,870 [DEBUG] interactive is False
+2026-07-04 08:04:14,871 [DEBUG] platform is win32
+2026-07-04 08:04:14,942 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:04:14,948 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 08:04:16,075 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 08:04:16,076 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 08:04:18,240 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 08:04:27,165 [INFO] Client connected: ('127.0.0.1', 53579)
+2026-07-04 08:04:27,168 [INFO] Stream loop started.
+2026-07-04 08:04:27,187 [INFO] Command: start  value=''
+2026-07-04 08:04:27,188 [INFO] Opening camera 0...
+2026-07-04 08:04:35,737 [INFO] Camera started successfully.
+2026-07-04 08:04:44,301 [INFO] Command: stop  value=''
+2026-07-04 08:04:44,610 [INFO] Camera stopped.
+2026-07-04 08:04:47,967 [INFO] Stream loop ended.
+2026-07-04 08:04:47,967 [INFO] Client disconnected.
+2026-07-04 08:18:08,450 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 08:18:08,457 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:18:08,459 [DEBUG] interactive is False
+2026-07-04 08:18:08,459 [DEBUG] platform is win32
+2026-07-04 08:18:08,523 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:18:08,527 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 08:18:09,889 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 08:18:09,889 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 08:18:12,115 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 08:18:36,723 [INFO] Client connected: ('127.0.0.1', 54808)
+2026-07-04 08:18:36,726 [INFO] Stream loop started.
+2026-07-04 08:18:36,744 [INFO] Command: start  value=''
+2026-07-04 08:18:36,745 [INFO] Opening camera 0...
+2026-07-04 08:18:42,906 [INFO] Camera started successfully.
+2026-07-04 08:19:22,722 [INFO] Stream loop ended.
+2026-07-04 08:19:23,039 [INFO] Camera stopped.
+2026-07-04 08:19:23,040 [INFO] Client disconnected.
+2026-07-04 08:33:06,576 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 08:33:06,597 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:33:06,599 [DEBUG] interactive is False
+2026-07-04 08:33:06,600 [DEBUG] platform is win32
+2026-07-04 08:33:06,732 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:33:06,738 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 08:33:08,145 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 08:33:08,145 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 08:35:28,456 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 08:35:28,463 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:35:28,464 [DEBUG] interactive is False
+2026-07-04 08:35:28,465 [DEBUG] platform is win32
+2026-07-04 08:35:28,519 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:35:28,524 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 08:35:29,481 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 08:35:29,482 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 08:35:31,514 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 08:35:31,897 [INFO] Client connected: ('127.0.0.1', 52133)
+2026-07-04 08:35:31,904 [INFO] Stream loop started.
+2026-07-04 08:35:31,919 [INFO] Command: start  value=''
+2026-07-04 08:35:31,922 [INFO] Opening camera 0...
+2026-07-04 08:35:39,038 [INFO] Camera started successfully.
+2026-07-04 08:35:51,422 [INFO] Stream loop ended.
+2026-07-04 08:35:51,748 [INFO] Camera stopped.
+2026-07-04 08:35:51,748 [INFO] Client disconnected.
+2026-07-04 08:43:24,578 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 08:43:24,585 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:43:24,587 [DEBUG] interactive is False
+2026-07-04 08:43:24,587 [DEBUG] platform is win32
+2026-07-04 08:43:24,649 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:43:24,653 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 08:43:25,728 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 08:43:25,729 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 08:43:27,691 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 08:43:27,930 [INFO] Client connected: ('127.0.0.1', 56282)
+2026-07-04 08:43:27,934 [INFO] Stream loop started.
+2026-07-04 08:43:27,946 [INFO] Command: start  value=''
+2026-07-04 08:43:27,947 [INFO] Opening camera 0...
+2026-07-04 08:43:34,375 [INFO] Camera started successfully.
+2026-07-04 08:43:57,830 [INFO] Command: stop  value=''
+2026-07-04 08:43:58,149 [INFO] Camera stopped.
+2026-07-04 08:43:59,080 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 08:43:59,082 [INFO] Stream loop ended.
+2026-07-04 08:43:59,083 [INFO] Client disconnected.
+2026-07-04 08:44:25,750 [INFO] Client connected: ('127.0.0.1', 56292)
+2026-07-04 08:44:25,753 [INFO] Stream loop started.
+2026-07-04 08:44:25,755 [INFO] Command: start  value=''
+2026-07-04 08:44:25,756 [INFO] Opening camera 0...
+2026-07-04 08:44:33,246 [INFO] Camera started successfully.
+2026-07-04 08:44:54,473 [INFO] Command: stop  value=''
+2026-07-04 08:44:54,789 [INFO] Camera stopped.
+2026-07-04 08:44:58,973 [INFO] Stream loop ended.
+2026-07-04 08:44:58,975 [INFO] Client disconnected.
+2026-07-04 08:56:19,294 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 08:56:19,315 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:56:19,319 [DEBUG] interactive is False
+2026-07-04 08:56:19,320 [DEBUG] platform is win32
+2026-07-04 08:56:19,425 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 08:56:19,433 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 08:56:21,211 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 08:56:21,211 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\models
+2026-07-04 08:56:24,392 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 08:56:24,651 [INFO] Client connected: ('127.0.0.1', 53261)
+2026-07-04 08:56:24,656 [INFO] Command: start  value=''
+2026-07-04 08:56:24,658 [INFO] Stream loop started.
+2026-07-04 08:56:24,659 [INFO] Opening camera 0...
+2026-07-04 08:56:38,386 [INFO] Camera started successfully.
+2026-07-04 08:56:59,995 [INFO] Command: stop  value=''
+2026-07-04 08:57:00,216 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 08:57:00,217 [INFO] Stream loop ended.
+2026-07-04 08:57:00,374 [INFO] Camera stopped.
+2026-07-04 08:57:00,379 [INFO] Client disconnected.
+2026-07-04 08:57:02,225 [INFO] Client connected: ('127.0.0.1', 53265)
+2026-07-04 08:57:02,234 [INFO] Command: start  value=''
+2026-07-04 08:57:02,236 [INFO] Stream loop started.
+2026-07-04 08:57:02,239 [INFO] Opening camera 0...
+2026-07-04 08:57:14,688 [INFO] Camera started successfully.
+2026-07-04 08:58:58,263 [INFO] Command: stop  value=''
+2026-07-04 08:58:58,476 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 08:58:58,478 [INFO] Stream loop ended.
+2026-07-04 08:58:58,587 [INFO] Camera stopped.
+2026-07-04 08:58:58,593 [INFO] Client disconnected.
+2026-07-04 12:41:42,788 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 12:41:42,817 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 12:41:42,820 [DEBUG] interactive is False
+2026-07-04 12:41:42,821 [DEBUG] platform is win32
+2026-07-04 12:41:42,987 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 12:41:43,013 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 12:41:45,269 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 12:41:45,269 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\ml\models
+2026-07-04 12:41:48,439 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 12:41:48,819 [INFO] Client connected: ('127.0.0.1', 59637)
+2026-07-04 12:41:48,830 [INFO] Command: start  value=''
+2026-07-04 12:41:48,833 [INFO] Stream loop started.
+2026-07-04 12:41:48,838 [INFO] Opening camera 0...
+2026-07-04 12:41:57,565 [INFO] Camera started successfully.
+2026-07-04 12:43:06,121 [INFO] Command: stop  value=''
+2026-07-04 12:43:06,344 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 12:43:06,345 [INFO] Stream loop ended.
+2026-07-04 12:43:06,481 [INFO] Camera stopped.
+2026-07-04 12:43:06,483 [INFO] Client disconnected.
+2026-07-04 12:43:09,237 [INFO] Client connected: ('127.0.0.1', 57739)
+2026-07-04 12:43:09,240 [INFO] Stream loop started.
+2026-07-04 12:43:09,296 [INFO] Command: start  value=''
+2026-07-04 12:43:09,300 [INFO] Opening camera 0...
+2026-07-04 12:43:20,789 [INFO] Camera started successfully.
+2026-07-04 12:43:43,259 [INFO] Stream loop ended.
+2026-07-04 12:43:43,590 [INFO] Camera stopped.
+2026-07-04 12:43:43,594 [INFO] Client disconnected.
+2026-07-04 12:49:06,530 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 12:49:06,538 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 12:49:06,540 [DEBUG] interactive is False
+2026-07-04 12:49:06,541 [DEBUG] platform is win32
+2026-07-04 12:49:06,615 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 12:49:06,620 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 12:49:08,297 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 12:49:08,298 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\ml\models
+2026-07-04 12:49:10,740 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 12:49:10,835 [INFO] Client connected: ('127.0.0.1', 63383)
+2026-07-04 12:49:10,839 [INFO] Stream loop started.
+2026-07-04 12:49:10,870 [INFO] Command: start  value=''
+2026-07-04 12:49:10,872 [INFO] Opening camera 0...
+2026-07-04 12:49:23,132 [INFO] Camera started successfully.
+2026-07-04 12:49:26,200 [INFO] Command: stop  value=''
+2026-07-04 12:49:26,521 [INFO] Camera stopped.
+2026-07-04 12:49:27,471 [INFO] Stream loop ended.
+2026-07-04 12:49:27,473 [INFO] Client disconnected.
+2026-07-04 13:01:26,890 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 13:01:26,902 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 13:01:26,905 [DEBUG] interactive is False
+2026-07-04 13:01:26,906 [DEBUG] platform is win32
+2026-07-04 13:01:26,996 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 13:01:27,004 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 13:01:28,698 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 13:01:28,699 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\ml\models
+2026-07-04 13:01:31,394 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 13:01:31,955 [INFO] Client connected: ('127.0.0.1', 56814)
+2026-07-04 13:01:31,965 [INFO] Stream loop started.
+2026-07-04 13:01:31,983 [INFO] Command: start  value=''
+2026-07-04 13:01:31,985 [INFO] Opening camera 0...
+2026-07-04 13:01:44,057 [INFO] Camera started successfully.
+2026-07-04 13:01:48,756 [INFO] Stream loop ended.
+2026-07-04 13:01:49,093 [INFO] Camera stopped.
+2026-07-04 13:01:49,097 [INFO] Client disconnected.
+2026-07-04 13:34:34,095 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 13:34:34,108 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 13:34:34,111 [DEBUG] interactive is False
+2026-07-04 13:34:34,111 [DEBUG] platform is win32
+2026-07-04 13:34:34,201 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 13:34:34,207 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 13:34:35,866 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 13:34:35,867 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\FSLearn\ml\models
+2026-07-04 13:34:38,549 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 13:34:39,361 [INFO] Client connected: ('127.0.0.1', 50762)
+2026-07-04 13:34:39,383 [INFO] Stream loop started.
+2026-07-04 13:34:39,392 [INFO] Command: start  value=''
+2026-07-04 13:34:39,402 [INFO] Opening camera 0...
+2026-07-04 13:34:48,072 [INFO] Camera started successfully.
+2026-07-04 13:35:19,460 [INFO] Stream loop ended.
+2026-07-04 13:35:19,822 [INFO] Camera stopped.
+2026-07-04 13:35:19,824 [INFO] Client disconnected.
+2026-07-04 15:29:35,701 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 15:29:35,726 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 15:29:35,728 [DEBUG] interactive is False
+2026-07-04 15:29:35,728 [DEBUG] platform is win32
+2026-07-04 15:29:35,843 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 15:29:35,859 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 15:29:37,927 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 15:29:37,928 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\Capstone1\ml\models
+2026-07-04 15:29:48,695 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 15:29:49,142 [INFO] Client connected: ('127.0.0.1', 62874)
+2026-07-04 15:29:49,145 [INFO] Stream loop started.
+2026-07-04 15:29:49,172 [INFO] Command: start  value=''
+2026-07-04 15:29:49,173 [INFO] Opening camera 0...
+2026-07-04 15:29:56,186 [INFO] Camera started successfully.
+2026-07-04 15:30:39,236 [INFO] Command: stop  value=''
+2026-07-04 15:30:39,256 [INFO] Camera stopped.
+2026-07-04 15:30:39,844 [INFO] Command: start  value=''
+2026-07-04 15:30:39,846 [INFO] Opening camera 0...
+2026-07-04 15:30:47,009 [INFO] Camera started successfully.
+2026-07-04 15:31:01,425 [INFO] Command: stop  value=''
+2026-07-04 15:31:01,725 [INFO] Camera stopped.
+2026-07-04 15:31:02,976 [INFO] Stream loop ended.
+2026-07-04 15:31:02,977 [INFO] Client disconnected.
+2026-07-04 18:35:15,127 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 18:35:15,150 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 18:35:15,152 [DEBUG] interactive is False
+2026-07-04 18:35:15,153 [DEBUG] platform is win32
+2026-07-04 18:35:15,251 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 18:35:15,265 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 18:35:16,883 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 18:35:16,884 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\Capstone1\ml\models
+2026-07-04 18:35:28,730 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 18:35:28,809 [INFO] Client connected: ('127.0.0.1', 61566)
+2026-07-04 18:35:28,812 [INFO] Command: start  value=''
+2026-07-04 18:35:28,813 [INFO] Stream loop started.
+2026-07-04 18:35:28,815 [INFO] Opening camera 0...
+2026-07-04 18:35:37,040 [INFO] Camera started successfully.
+2026-07-04 18:41:40,785 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 18:41:40,802 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 18:41:40,805 [DEBUG] interactive is False
+2026-07-04 18:41:40,805 [DEBUG] platform is win32
+2026-07-04 18:41:40,929 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 18:41:40,938 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 18:41:43,084 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 18:41:43,085 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\Capstone1\ml\models
+2026-07-04 18:41:46,897 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 18:41:47,250 [INFO] Client connected: ('127.0.0.1', 51163)
+2026-07-04 18:41:47,259 [INFO] Command: start  value=''
+2026-07-04 18:41:47,261 [INFO] Stream loop started.
+2026-07-04 18:41:47,262 [INFO] Opening camera 0...
+2026-07-04 18:41:59,854 [INFO] Camera started successfully.
+2026-07-04 18:42:37,588 [INFO] Command: stop  value=''
+2026-07-04 18:42:37,813 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 18:42:37,814 [INFO] Stream loop ended.
+2026-07-04 18:42:37,961 [INFO] Camera stopped.
+2026-07-04 18:42:37,962 [INFO] Client disconnected.
+2026-07-04 18:42:37,963 [INFO] Client connected: ('127.0.0.1', 56234)
+2026-07-04 18:42:37,965 [INFO] Command: start  value=''
+2026-07-04 18:42:37,965 [INFO] Stream loop started.
+2026-07-04 18:42:37,965 [INFO] Opening camera 0...
+2026-07-04 18:42:50,442 [INFO] Camera started successfully.
+2026-07-04 18:43:08,837 [INFO] Command: stop  value=''
+2026-07-04 18:43:09,056 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 18:43:09,057 [INFO] Stream loop ended.
+2026-07-04 18:43:09,164 [INFO] Camera stopped.
+2026-07-04 18:43:09,169 [INFO] Client disconnected.
+2026-07-04 18:43:09,171 [INFO] Client connected: ('127.0.0.1', 52552)
+2026-07-04 18:43:09,174 [INFO] Command: start  value=''
+2026-07-04 18:43:09,176 [INFO] Stream loop started.
+2026-07-04 18:43:09,177 [INFO] Opening camera 0...
+2026-07-04 18:43:22,029 [INFO] Camera started successfully.
+2026-07-04 18:43:25,411 [INFO] Command: stop  value=''
+2026-07-04 18:43:25,622 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 18:43:25,622 [INFO] Stream loop ended.
+2026-07-04 18:43:25,724 [INFO] Camera stopped.
+2026-07-04 18:43:25,745 [INFO] Client disconnected.
+2026-07-04 18:48:01,361 [INFO] Client connected: ('127.0.0.1', 53295)
+2026-07-04 18:48:01,366 [INFO] Command: start  value=''
+2026-07-04 18:48:01,367 [INFO] Stream loop started.
+2026-07-04 18:48:01,368 [INFO] Opening camera 0...
+2026-07-04 18:48:13,544 [INFO] Camera started successfully.
+2026-07-04 18:48:50,404 [INFO] Command: stop  value=''
+2026-07-04 18:48:50,614 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 18:48:50,615 [INFO] Stream loop ended.
+2026-07-04 18:48:50,739 [INFO] Camera stopped.
+2026-07-04 18:48:50,741 [INFO] Client disconnected.
+2026-07-04 18:55:58,912 [DEBUG] matplotlib data path: C:\Users\dexte\AppData\Local\Programs\Python\Python311\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 18:55:58,923 [DEBUG] CONFIGDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 18:55:58,926 [DEBUG] interactive is False
+2026-07-04 18:55:58,928 [DEBUG] platform is win32
+2026-07-04 18:55:59,023 [DEBUG] CACHEDIR=C:\Users\dexte\AppData\Local\matplotlib
+2026-07-04 18:55:59,032 [DEBUG] Using fontManager instance from C:\Users\dexte\AppData\Local\matplotlib\fontlist-v3.11.0.json
+2026-07-04 18:56:00,506 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 18:56:00,506 [INFO] Using models from: C:\Users\dexte\Documents\GitHub\Capstone1\ml\models
+2026-07-04 18:56:03,176 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 18:56:03,231 [INFO] Client connected: ('127.0.0.1', 52670)
+2026-07-04 18:56:03,241 [INFO] Command: start  value=''
+2026-07-04 18:56:03,241 [INFO] Stream loop started.
+2026-07-04 18:56:03,243 [INFO] Opening camera 0...
+2026-07-04 18:56:16,353 [INFO] Camera started successfully.
+2026-07-04 18:58:42,700 [INFO] Command: stop  value=''
+2026-07-04 18:58:42,916 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 18:58:42,916 [INFO] Stream loop ended.
+2026-07-04 18:58:43,017 [INFO] Camera stopped.
+2026-07-04 18:58:43,020 [INFO] Client disconnected.
+2026-07-04 19:02:08,087 [INFO] Client connected: ('127.0.0.1', 55375)
+2026-07-04 19:02:08,098 [INFO] Command: start  value=''
+2026-07-04 19:02:08,100 [INFO] Stream loop started.
+2026-07-04 19:02:08,101 [INFO] Opening camera 0...
+2026-07-04 19:02:21,293 [INFO] Camera started successfully.
+2026-07-04 19:02:24,267 [INFO] Command: stop  value=''
+2026-07-04 19:02:24,479 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 19:02:24,480 [INFO] Stream loop ended.
+2026-07-04 19:02:24,628 [INFO] Camera stopped.
+2026-07-04 19:02:24,629 [INFO] Client disconnected.
+2026-07-04 19:02:27,518 [INFO] Client connected: ('127.0.0.1', 55377)
+2026-07-04 19:02:27,519 [INFO] Command: start  value=''
+2026-07-04 19:02:27,521 [INFO] Stream loop started.
+2026-07-04 19:02:27,521 [INFO] Opening camera 0...
+2026-07-04 19:02:38,807 [INFO] Camera started successfully.
+2026-07-04 19:02:46,728 [INFO] Command: stop  value=''
+2026-07-04 19:02:46,942 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 19:02:46,943 [INFO] Stream loop ended.
+2026-07-04 19:02:47,040 [INFO] Camera stopped.
+2026-07-04 19:02:47,047 [INFO] Client disconnected.
+2026-07-04 19:02:53,035 [INFO] Client connected: ('127.0.0.1', 54523)
+2026-07-04 19:02:53,038 [INFO] Command: start  value=''
+2026-07-04 19:02:53,038 [INFO] Stream loop started.
+2026-07-04 19:02:53,039 [INFO] Opening camera 0...
+2026-07-04 19:02:54,648 [INFO] Command: stop  value=''
+2026-07-04 19:02:54,691 [INFO] Stream loop ended.
+2026-07-04 19:02:54,691 [INFO] Client disconnected.
+2026-07-04 19:03:05,599 [INFO] Camera started successfully.
+2026-07-04 22:16:36,331 [DEBUG] matplotlib data path: C:\Users\anjof\AppData\Local\Python\pythoncore-3.11-64\Lib\site-packages\matplotlib\mpl-data
+2026-07-04 22:16:36,372 [DEBUG] CONFIGDIR=C:\Users\anjof\.matplotlib
+2026-07-04 22:16:36,374 [DEBUG] interactive is False
+2026-07-04 22:16:36,374 [DEBUG] platform is win32
+2026-07-04 22:16:36,464 [DEBUG] CACHEDIR=C:\Users\anjof\.matplotlib
+2026-07-04 22:16:36,484 [DEBUG] Using fontManager instance from C:\Users\anjof\.matplotlib\fontlist-v390.json
+2026-07-04 22:16:46,706 [DEBUG] Falling back to TensorFlow client; we recommended you install the Cloud TPU client directly with pip install cloud-tpu-client.
+2026-07-04 22:16:48,838 [DEBUG] Creating converter from 7 to 5
+2026-07-04 22:16:48,838 [DEBUG] Creating converter from 5 to 7
+2026-07-04 22:16:48,838 [DEBUG] Creating converter from 7 to 5
+2026-07-04 22:16:48,839 [DEBUG] Creating converter from 5 to 7
+2026-07-04 22:17:04,376 [INFO] Starting FSLearn Gesture Server  model=random_forest  camera=0
+2026-07-04 22:17:04,377 [INFO] Using models from: C:\Users\anjof\sign_language\FSLearn\ml\models
+2026-07-04 22:17:06,170 [INFO] Listening on 127.0.0.1:5005
+2026-07-04 22:17:06,399 [INFO] Client connected: ('127.0.0.1', 62569)
+2026-07-04 22:17:06,405 [INFO] Stream loop started.
+2026-07-04 22:17:06,445 [INFO] Command: start  value=''
+2026-07-04 22:17:06,447 [INFO] Opening camera 0...
+2026-07-04 22:17:17,132 [INFO] Camera started successfully.
+2026-07-04 22:20:10,835 [INFO] Stream loop ended.
+2026-07-04 22:20:11,177 [INFO] Camera stopped.
+2026-07-04 22:20:11,177 [INFO] Client disconnected.
+2026-07-04 22:21:29,753 [INFO] Client connected: ('127.0.0.1', 50988)
+2026-07-04 22:21:29,756 [INFO] Command: start  value=''
+2026-07-04 22:21:29,757 [INFO] Stream loop started.
+2026-07-04 22:21:29,758 [INFO] Opening camera 0...
+2026-07-04 22:21:39,943 [INFO] Camera started successfully.
+2026-07-04 22:26:55,895 [INFO] Stream loop ended.
+2026-07-04 22:26:56,237 [INFO] Camera stopped.
+2026-07-04 22:26:56,238 [INFO] Client disconnected.
+2026-07-04 22:27:19,874 [INFO] Client connected: ('127.0.0.1', 61534)
+2026-07-04 22:27:19,875 [INFO] Command: start  value=''
+2026-07-04 22:27:19,876 [INFO] Stream loop started.
+2026-07-04 22:27:19,876 [INFO] Opening camera 0...
+2026-07-04 22:27:33,788 [INFO] Camera started successfully.
+2026-07-04 22:27:44,479 [INFO] Command: stop  value=''
+2026-07-04 22:27:44,593 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 22:27:44,594 [INFO] Stream loop ended.
+2026-07-04 22:27:44,800 [INFO] Camera stopped.
+2026-07-04 22:27:44,801 [INFO] Client disconnected.
+2026-07-04 22:27:50,422 [INFO] Client connected: ('127.0.0.1', 53269)
+2026-07-04 22:27:50,428 [INFO] Command: start  value=''
+2026-07-04 22:27:50,429 [INFO] Stream loop started.
+2026-07-04 22:27:50,430 [INFO] Opening camera 0...
+2026-07-04 22:28:03,227 [INFO] Camera started successfully.
+2026-07-04 22:33:45,099 [INFO] Stream loop ended.
+2026-07-04 22:33:45,414 [INFO] Camera stopped.
+2026-07-04 22:33:45,414 [INFO] Client disconnected.
+2026-07-04 22:34:11,901 [INFO] Client connected: ('127.0.0.1', 61613)
+2026-07-04 22:34:11,903 [INFO] Command: start  value=''
+2026-07-04 22:34:11,904 [INFO] Stream loop started.
+2026-07-04 22:34:11,905 [INFO] Opening camera 0...
+2026-07-04 22:34:15,023 [INFO] Stream loop: connection closed ([WinError 10054] An existing connection was forcibly closed by the remote host)
+2026-07-04 22:34:15,025 [INFO] Stream loop ended.
+2026-07-04 22:34:15,025 [INFO] Client disconnected.
+2026-07-04 22:34:24,518 [INFO] Camera started successfully.
+2026-07-04 23:04:09,808 [INFO] Client connected: ('127.0.0.1', 49196)
+2026-07-04 23:04:09,812 [INFO] Command: start  value=''
+2026-07-04 23:04:09,812 [INFO] Stream loop started.
+2026-07-04 23:04:09,815 [INFO] Opening camera 0...
+2026-07-04 23:04:09,816 [INFO] Camera started successfully.
+2026-07-04 23:07:16,147 [INFO] Command: stop  value=''
+2026-07-04 23:07:16,378 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-04 23:07:16,379 [INFO] Stream loop ended.
+2026-07-04 23:07:16,540 [INFO] Camera stopped.
+2026-07-04 23:07:16,541 [INFO] Client disconnected.
+2026-07-04 23:07:23,693 [INFO] Client connected: ('127.0.0.1', 62756)
+2026-07-04 23:07:23,697 [INFO] Stream loop started.
+2026-07-04 23:07:23,698 [INFO] Command: start  value=''
+2026-07-04 23:07:23,700 [INFO] Opening camera 0...
+2026-07-04 23:07:30,035 [INFO] Command: stop  value=''
+2026-07-04 23:07:30,086 [INFO] Stream loop ended.
+2026-07-04 23:07:30,087 [INFO] Client disconnected.
+2026-07-04 23:07:37,203 [INFO] Camera started successfully.
+2026-07-06 15:51:16,728 [INFO] Client connected: ('127.0.0.1', 63678)
+2026-07-06 15:51:16,752 [INFO] Command: start  value=''
+2026-07-06 15:51:16,752 [INFO] Stream loop started.
+2026-07-06 15:51:16,754 [INFO] Opening camera 0...
+2026-07-06 15:51:16,755 [INFO] Camera started successfully.
+2026-07-06 15:51:35,024 [INFO] Command: stop  value=''
+2026-07-06 15:51:35,174 [INFO] Camera stopped.
+2026-07-06 15:51:35,253 [INFO] Stream loop: connection closed ([WinError 10053] An established connection was aborted by the software in your host machine)
+2026-07-06 15:51:35,253 [INFO] Stream loop ended.
+2026-07-06 15:51:35,255 [INFO] Client disconnected.
+2026-07-06 15:51:36,654 [INFO] Client connected: ('127.0.0.1', 63679)
+2026-07-06 15:51:36,656 [INFO] Stream loop started.
+2026-07-06 15:51:36,682 [INFO] Command: start  value=''
+2026-07-06 15:51:36,683 [INFO] Opening camera 0...
+2026-07-06 15:51:50,688 [INFO] Camera started successfully.
+2026-07-06 15:53:02,317 [INFO] Command: stop  value=''
+2026-07-06 15:53:02,653 [INFO] Camera stopped.
+2026-07-06 15:53:04,218 [INFO] Stream loop: connection closed ([WinError 10054] An existing connection was forcibly closed by the remote host)
+2026-07-06 15:53:04,219 [INFO] Stream loop ended.
+2026-07-06 15:53:04,224 [INFO] Client disconnected.
+2026-07-06 15:53:29,390 [INFO] Client connected: ('127.0.0.1', 50068)
+2026-07-06 15:53:29,395 [INFO] Stream loop started.
+2026-07-06 15:53:29,417 [INFO] Command: start  value=''
+2026-07-06 15:53:29,418 [INFO] Opening camera 0...
+2026-07-06 15:53:32,387 [INFO] Command: clear  value=''
+2026-07-06 15:53:43,486 [INFO] Camera started successfully.
+2026-07-06 15:55:28,398 [INFO] Command: clear  value=''
+2026-07-06 15:55:37,346 [INFO] Command: stop  value=''
+2026-07-06 15:55:37,673 [INFO] Camera stopped.
+2026-07-06 15:55:43,099 [INFO] Command: clear  value=''
+2026-07-06 15:55:44,432 [INFO] Command: start  value=''
+2026-07-06 15:55:44,433 [INFO] Opening camera 0...
+2026-07-06 15:55:48,437 [INFO] Command: stop  value=''
+2026-07-06 15:55:49,528 [INFO] Stream loop ended.
+2026-07-06 15:55:49,528 [INFO] Client disconnected.
+2026-07-06 15:55:55,147 [INFO] Client connected: ('127.0.0.1', 53626)
+2026-07-06 15:55:55,148 [INFO] Command: start  value=''
+2026-07-06 15:55:55,150 [INFO] Stream loop started.
+2026-07-06 15:55:55,151 [INFO] Opening camera 0...
+2026-07-06 15:55:56,781 [INFO] Camera started successfully.
+2026-07-06 15:56:01,842 [INFO] Camera started successfully.
+2026-07-06 15:56:14,636 [INFO] Stream loop: connection closed ([WinError 10054] An existing connection was forcibly closed by the remote host)
+2026-07-06 15:56:14,637 [INFO] Stream loop ended.
+2026-07-06 15:56:14,959 [INFO] Camera stopped.
+2026-07-06 15:56:14,959 [INFO] Client disconnected.
+2026-07-06 15:59:29,399 [INFO] Client connected: ('127.0.0.1', 63819)
+2026-07-06 15:59:29,404 [INFO] Stream loop started.
+2026-07-06 15:59:29,429 [INFO] Command: start  value=''
+2026-07-06 15:59:29,430 [INFO] Opening camera 0...
+2026-07-06 15:59:34,457 [INFO] Command: clear  value=''
+2026-07-06 15:59:42,790 [INFO] Camera started successfully.

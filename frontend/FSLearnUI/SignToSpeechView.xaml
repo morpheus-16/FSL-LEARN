@@ -1,0 +1,366 @@
+<UserControl x:Class="FSLearnUI.SignToSpeechView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             mc:Ignorable="d" 
+             d:DesignHeight="640" d:DesignWidth="870"
+             Background="#F1F5F9"
+             FontFamily="Segoe UI"
+             Unloaded="UserControl_Unloaded">
+    
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="70"/>   <!-- Page Header -->
+            <RowDefinition x:Name="PracticeBannerRow" Height="0"/>  <!-- Practice Banner (hidden by default) -->
+            <RowDefinition Height="*"/>    <!-- Main Content -->
+            <RowDefinition Height="58"/>   <!-- Bottom Mode Bar -->
+        </Grid.RowDefinitions>
+
+        <!-- ===== PAGE HEADER ===== -->
+        <Grid Grid.Row="0" Margin="28,0,28,0" VerticalAlignment="Center">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                <TextBlock Text="🤟" FontSize="26" VerticalAlignment="Center" Margin="0,0,12,0"/>
+                <TextBlock Text="Sign Language Interpreter" FontSize="22" FontWeight="Bold" Foreground="#0F172A" VerticalAlignment="Center"/>
+            </StackPanel>
+        </Grid>
+
+        <!-- ===== PRACTICE BANNER ===== -->
+        <Border x:Name="PracticeBanner" Grid.Row="1" Background="#EFF6FF" BorderBrush="#60A5FA" BorderThickness="0,0,0,2" Visibility="Collapsed" Padding="24,10">
+            <Grid>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Left">
+                    <TextBlock Text="📚" FontSize="18" VerticalAlignment="Center" Margin="0,0,10,0"/>
+                    <StackPanel VerticalAlignment="Center">
+                        <TextBlock x:Name="PracticeModuleLabel" Text="Practice: Alphabet (A-Z)" FontSize="13" FontWeight="Bold" Foreground="#1D4ED8"/>
+                        <TextBlock x:Name="PracticeHintLabel" Text="Sign the letters shown below. The system will recognise each sign automatically." FontSize="11" Foreground="#64748B"/>
+                    </StackPanel>
+                </StackPanel>
+                <!-- Target signs chips -->
+                <WrapPanel x:Name="PracticeSignsPanel" HorizontalAlignment="Right" VerticalAlignment="Center" MaxWidth="420"/>
+            </Grid>
+        </Border>
+
+        <!-- ===== MAIN CONTENT ===== -->
+        <Grid Grid.Row="2" Margin="20,0,20,10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>       <!-- Left: Camera -->
+                <ColumnDefinition Width="285"/>     <!-- Right: Info Panels -->
+            </Grid.ColumnDefinitions>
+
+            <!-- ===== LEFT: CAMERA FEED CARD ===== -->
+            <Grid Grid.Column="0" Margin="0,0,16,0">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>     <!-- Camera card -->
+                    <RowDefinition Height="52"/>    <!-- Start/Stop/Flip buttons -->
+                </Grid.RowDefinitions>
+
+                <!-- Camera card (light background) -->
+                <Border Grid.Row="0" CornerRadius="14" Background="#FFFFFF" BorderThickness="2" BorderBrush="#60A5FA" ClipToBounds="True">
+                    <Grid>
+                        <!-- Camera stream -->
+                        <Image x:Name="CameraImage" Stretch="UniformToFill" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                        <!-- Camera feed header overlay -->
+                        <Grid VerticalAlignment="Top" Margin="14,12,14,0">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                <TextBlock Text="📷" FontSize="13" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                                <TextBlock Text="Camera Feed" FontSize="13" FontWeight="Bold" Foreground="#1E293B" VerticalAlignment="Center"/>
+                            </StackPanel>
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                <Border x:Name="StatusDot" Width="9" Height="9" CornerRadius="4.5" Background="#EF4444" Margin="0,0,7,0" VerticalAlignment="Center"/>
+                                <TextBlock x:Name="StatusText" Text="Disconnected" FontSize="12" FontWeight="SemiBold" Foreground="#475569" VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </Grid>
+
+                        <!-- Offline overlay -->
+                        <StackPanel x:Name="OfflineOverlay" VerticalAlignment="Center" HorizontalAlignment="Center">
+                            <TextBlock Text="🎥" FontSize="64" HorizontalAlignment="Center" Margin="0,0,0,16"/>
+                            <TextBlock Text="Camera Feed Offline" FontSize="18" FontWeight="Bold" Foreground="#0F172A" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+                            <TextBlock Text="Press Start to begin capturing Filipino Sign Language." FontSize="12" Foreground="#64748B" HorizontalAlignment="Center" TextAlignment="Center" Width="280" TextWrapping="Wrap"/>
+                        </StackPanel>
+
+                        <!-- Loading overlay -->
+                        <StackPanel x:Name="LoadingOverlay" VerticalAlignment="Center" HorizontalAlignment="Center" Visibility="Collapsed">
+                            <TextBlock Text="⏳" FontSize="56" Foreground="#60A5FA" HorizontalAlignment="Center" Margin="0,0,0,12"/>
+                            <TextBlock Text="Connecting to backend..." FontSize="15" FontWeight="Bold" Foreground="#1E293B" HorizontalAlignment="Center"/>
+                        </StackPanel>
+
+                        <!-- FPS badge -->
+                        <Border Background="#E2E8F0" CornerRadius="6" VerticalAlignment="Bottom" HorizontalAlignment="Left" Padding="10,5" Margin="14,0,0,14">
+                            <TextBlock x:Name="FpsLabel" Text="FPS: --" FontSize="11" Foreground="#334155" FontWeight="Bold"/>
+                        </Border>
+                    </Grid>
+                </Border>
+
+                <!-- Camera control buttons -->
+                <Grid Grid.Row="1" Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="10"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Start -->
+                    <Button x:Name="StartBtn" Grid.Column="0" Content="▶  Start" Click="StartBtn_Click" Height="38" Cursor="Hand">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border x:Name="bd" Background="#22C55E" CornerRadius="10">
+                                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="bd" Property="Background" Value="#16A34A"/>
+                                    </Trigger>
+                                    <Trigger Property="IsEnabled" Value="False">
+                                        <Setter TargetName="bd" Property="Background" Value="#CBD5E1"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Button.Template>
+                        <Button.Foreground><SolidColorBrush Color="White"/></Button.Foreground>
+                        <Button.FontWeight>Bold</Button.FontWeight>
+                        <Button.FontSize>13</Button.FontSize>
+                    </Button>
+
+                    <!-- Stop -->
+                    <Button x:Name="StopBtn" Grid.Column="2" Content="⬛  Stop" Click="StopBtn_Click" Height="38" IsEnabled="False" Cursor="Hand">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border x:Name="bd" Background="#EF4444" CornerRadius="10">
+                                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="bd" Property="Background" Value="#DC2626"/>
+                                    </Trigger>
+                                    <Trigger Property="IsEnabled" Value="False">
+                                        <Setter TargetName="bd" Property="Background" Value="#CBD5E1"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Button.Template>
+                        <Button.Foreground><SolidColorBrush Color="White"/></Button.Foreground>
+                        <Button.FontWeight>Bold</Button.FontWeight>
+                        <Button.FontSize>13</Button.FontSize>
+                    </Button>
+
+                    <!-- Flip -->
+                    <Button x:Name="FlipBtn" Grid.Column="4" Content="⇄  Flip" Click="FlipBtn_Click" Height="38" IsEnabled="False" Cursor="Hand">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border x:Name="bd" Background="#F59E0B" CornerRadius="10">
+                                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                                <ControlTemplate.Triggers>
+                                    <Trigger Property="IsMouseOver" Value="True">
+                                        <Setter TargetName="bd" Property="Background" Value="#D97706"/>
+                                    </Trigger>
+                                    <Trigger Property="IsEnabled" Value="False">
+                                        <Setter TargetName="bd" Property="Background" Value="#CBD5E1"/>
+                                    </Trigger>
+                                </ControlTemplate.Triggers>
+                            </ControlTemplate>
+                        </Button.Template>
+                        <Button.Foreground><SolidColorBrush Color="White"/></Button.Foreground>
+                        <Button.FontWeight>Bold</Button.FontWeight>
+                        <Button.FontSize>13</Button.FontSize>
+                    </Button>
+                </Grid>
+            </Grid>
+
+            <!-- ===== RIGHT PANELS (light background cards) ===== -->
+            <Grid Grid.Column="1">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="150"/>   <!-- Current Sign -->
+                    <RowDefinition Height="14"/>    <!-- Spacer -->
+                    <RowDefinition Height="*"/>     <!-- My Sentence -->
+                    <RowDefinition Height="14"/>    <!-- Spacer -->
+                    <RowDefinition Height="140"/>   <!-- History -->
+                </Grid.RowDefinitions>
+
+                <!-- CURRENT SIGN CARD -->
+                <Border Grid.Row="0" Background="#FFFFFF" CornerRadius="14" BorderThickness="1.5" BorderBrush="#8B5CF6">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="14" Color="#000000" ShadowDepth="3" Opacity="0.08"/>
+                    </Border.Effect>
+                    <Grid Margin="16,14,16,14">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- Header row with mode badge -->
+                        <Grid Grid.Row="0" Margin="0,0,0,6">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                <TextBlock Text="🎯" FontSize="13" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                                <TextBlock Text="Current Sign" FontSize="13" FontWeight="Bold" Foreground="#1E293B" VerticalAlignment="Center"/>
+                            </StackPanel>
+                            <Border x:Name="ModeBadge" Background="#60A5FA" CornerRadius="6" Padding="10,3" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                <TextBlock x:Name="ModeBadgeText" Text="Letters" FontSize="11" FontWeight="Bold" Foreground="White"/>
+                            </Border>
+                        </Grid>
+
+                        <!-- Big prediction letter -->
+                        <TextBlock x:Name="PredictionText" Grid.Row="1" Text="—" FontSize="46" FontWeight="Bold" Foreground="#60A5FA" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+                        <!-- Confidence bar -->
+                        <StackPanel Grid.Row="2">
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,5">
+                                <TextBlock Text="🎯 Confidence: " FontSize="11" Foreground="#475569" VerticalAlignment="Center"/>
+                                <TextBlock x:Name="ConfidenceText" Text="—" FontSize="11" FontWeight="Bold" Foreground="#60A5FA" VerticalAlignment="Center"/>
+                            </StackPanel>
+                            <ProgressBar x:Name="ConfidenceProgress" Height="6" Minimum="0" Maximum="100" Value="0" Foreground="#60A5FA" Background="#E2E8F0" BorderThickness="0">
+                                <ProgressBar.Resources>
+                                    <Style TargetType="Border">
+                                        <Setter Property="CornerRadius" Value="3"/>
+                                    </Style>
+                                </ProgressBar.Resources>
+                            </ProgressBar>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <!-- MY SENTENCE CARD -->
+                <Border Grid.Row="2" Background="#FFFFFF" CornerRadius="14" BorderThickness="1.5" BorderBrush="#EC4899">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="14" Color="#000000" ShadowDepth="3" Opacity="0.08"/>
+                    </Border.Effect>
+                    <Grid Margin="16,14,16,14">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="Auto"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- Header -->
+                        <Grid Grid.Row="0" Margin="0,0,0,10">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                <TextBlock Text="✏️" FontSize="13" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                                <TextBlock Text="My Sentence" FontSize="13" FontWeight="Bold" Foreground="#1E293B" VerticalAlignment="Center"/>
+                            </StackPanel>
+                            <Border Background="#E2E8F0" CornerRadius="6" Padding="8,3" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                <TextBlock x:Name="WordCountLabel" Text="0 words" FontSize="11" Foreground="#475569"/>
+                            </Border>
+                        </Grid>
+
+                        <!-- Sentence display -->
+                        <Border Grid.Row="1" Background="#F8FAFC" CornerRadius="10" Padding="12" BorderThickness="1" BorderBrush="#E2E8F0">
+                            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                                <TextBlock x:Name="SentenceText" Text="Signs will appear here..." FontSize="14" Foreground="#1F2937" TextWrapping="Wrap" LineHeight="20"/>
+                            </ScrollViewer>
+                        </Border>
+
+                        <!-- Undo / Clear buttons -->
+                        <Grid Grid.Row="2" Margin="0,12,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="8"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <Button x:Name="UndoBtn" Grid.Column="0" Content="↩  Undo" Click="UndoBtn_Click" Height="34" Cursor="Hand">
+                                <Button.Template>
+                                    <ControlTemplate TargetType="Button">
+                                        <Border x:Name="bd" Background="#E2E8F0" CornerRadius="8">
+                                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter TargetName="bd" Property="Background" Value="#CBD5E1"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Button.Template>
+                                <Button.Foreground><SolidColorBrush Color="#334155"/></Button.Foreground>
+                                <Button.FontSize>12</Button.FontSize>
+                                <Button.FontWeight>SemiBold</Button.FontWeight>
+                            </Button>
+
+                            <Button x:Name="ClearBtn" Grid.Column="2" Content="🗑  Clear" Click="ClearBtn_Click" Height="34" Cursor="Hand">
+                                <Button.Template>
+                                    <ControlTemplate TargetType="Button">
+                                        <Border x:Name="bd" Background="#FEE2E2" CornerRadius="8">
+                                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                        </Border>
+                                        <ControlTemplate.Triggers>
+                                            <Trigger Property="IsMouseOver" Value="True">
+                                                <Setter TargetName="bd" Property="Background" Value="#FCA5A5"/>
+                                            </Trigger>
+                                        </ControlTemplate.Triggers>
+                                    </ControlTemplate>
+                                </Button.Template>
+                                <Button.Foreground><SolidColorBrush Color="#991B1B"/></Button.Foreground>
+                                <Button.FontSize>12</Button.FontSize>
+                                <Button.FontWeight>SemiBold</Button.FontWeight>
+                            </Button>
+                        </Grid>
+                    </Grid>
+                </Border>
+
+                <!-- HISTORY CARD -->
+                <Border Grid.Row="4" Background="#FFFFFF" CornerRadius="14" BorderThickness="1.5" BorderBrush="#F59E0B">
+                    <Border.Effect>
+                        <DropShadowEffect BlurRadius="14" Color="#000000" ShadowDepth="3" Opacity="0.08"/>
+                    </Border.Effect>
+                    <Grid Margin="14,12,14,12">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                        <!-- Header -->
+                        <Grid Grid.Row="0" Margin="0,0,0,8">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                <TextBlock Text="🗂" FontSize="12" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                                <TextBlock Text="History" FontSize="13" FontWeight="Bold" Foreground="#1E293B" VerticalAlignment="Center"/>
+                            </StackPanel>
+                            <Border Background="#E2E8F0" CornerRadius="6" Padding="8,3" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                <TextBlock x:Name="HistoryCountLabel" Text="0 entries" FontSize="11" Foreground="#475569"/>
+                            </Border>
+                        </Grid>
+
+                        <!-- History list -->
+                        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                            <StackPanel x:Name="HistoryPanel"/>
+                        </ScrollViewer>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Grid>
+
+        <!-- ===== BOTTOM MODE BAR ===== -->
+        <Border Grid.Row="3" Background="#FFFFFF" BorderThickness="0,1,0,0" BorderBrush="#E2E8F0">
+            <Grid Margin="28,0,28,0" VerticalAlignment="Center">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Center">
+                    <TextBlock Text="🎮" FontSize="14" VerticalAlignment="Center" Margin="0,0,8,0"/>
+                    <TextBlock Text="Mode:" FontSize="13" FontWeight="Bold" Foreground="#475569" VerticalAlignment="Center" Margin="0,0,18,0"/>
+
+                    <!-- Letters tab -->
+                    <Border x:Name="LettersTab" Background="#60A5FA" CornerRadius="8" Padding="16,6" Margin="0,0,8,0" Cursor="Hand" MouseLeftButtonUp="LettersTab_Click">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="🔤" FontSize="12" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                            <TextBlock Text="Letters" FontSize="12" FontWeight="Bold" Foreground="White" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Words tab -->
+                    <Border x:Name="WordsTab" Background="#E2E8F0" CornerRadius="8" Padding="16,6" Cursor="Hand" MouseLeftButtonUp="WordsTab_Click">
+                        <StackPanel Orientation="Horizontal">
+                            <TextBlock Text="📝" FontSize="12" VerticalAlignment="Center" Margin="0,0,6,0"/>
+                            <TextBlock Text="Words" FontSize="12" FontWeight="Bold" Foreground="#475569" VerticalAlignment="Center"/>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Hidden radio buttons for mode logic -->
+        <StackPanel Visibility="Collapsed">
+            <RadioButton x:Name="LettersRadio" IsChecked="True" Checked="LettersRadio_Checked"/>
+            <RadioButton x:Name="WordsRadio" Checked="WordsRadio_Checked"/>
+        </StackPanel>
+    </Grid>
+</UserControl>

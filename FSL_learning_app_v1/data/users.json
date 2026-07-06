@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "username": "yuki",
+    "password": "qqq",
+    "email": "yuki@school.edu",
+    "role": "student",
+    "created_at": "2026-01-01T10:00:00",
+    "last_login": "2026-07-04T13:51:59.104675",
+    "preferences": {
+      "language": "Filipino",
+      "theme": "light",
+      "notification": true
+    }
+  },
+  {
+    "id": 2,
+    "username": "mayang",
+    "password": "123456",
+    "email": "myang@gmail.com",
+    "role": "student",
+    "created_at": "2026-07-04T09:09:39.584991",
+    "last_login": "2026-07-04T09:09:45.877591",
+    "preferences": {
+      "language": "Filipino",
+      "theme": "light",
+      "notification": true
+    }
+  }
+]
